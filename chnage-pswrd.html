@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Change Password</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <h2>Change Password</h2>
+</div>
+
+<div class="container">
+
+  <input id="oldPassword" type="password" placeholder="Old Password"><br><br>
+  <input id="newPassword" type="password" placeholder="New Password"><br><br>
+
+  <button onclick="changePassword()">Change Password</button>
+
+  <br><br>
+  <button onclick="window.location.href='style.html'">Back</button>
+
+</div>
+
+<script src="auth.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const user = localStorage.getItem("currentUser");
+
+  if (!user) {
+    window.location.href = "./login.html";
+  }
+});
+</script>
+
+</body>
+</html>
